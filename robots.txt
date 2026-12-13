@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://affymulla5-lgtm.github.io/sitemap.xml
